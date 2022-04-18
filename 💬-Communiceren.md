@@ -1,0 +1,1 @@
+Ik luister aandachtig en denk mee met de opdrachtgever. Ik heb aantekeningen en aanpassing gemaakt van de feedback van de opdrachtgever: Iskandar Tange (debrief & mails); docenten: Joost (code hulp), Justus (Activity Diagram) & Charlie (visueel Design call);
