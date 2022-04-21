@@ -1,5 +1,5 @@
 ## Papieren schetsen
-![Wireflow](![Wireflow](https://github.com/M4TThys123/keep-users-in-control-activity-diagram/blob/main/assets/wirefow.JPG)
+![Wireflow](![Wireflow](https://github.com/M4TThys123/SPRINT-8-Coding-the-Curbs/blob/main/assets/IMG_2139.JPG)
 
 ## 🔥 Activity Diagram
 ### Wireflow
