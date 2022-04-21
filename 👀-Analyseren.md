@@ -14,9 +14,6 @@
 
 
 **Prioritern (MoSCoW)**
-
-*Bij projecten is het super belangrijk om prioriteiten te stellen, wij zijn daar van nature slecht in, want sommige dingen zijn leuker dan andere dingen...*
-
 - **Must have**, functionaliteiten die absoluut essentieel zijn
     - De content van de website is gerenderd op basis van de Coding the Curbs REST API.
     - Overzichtelijke lijst van naam, locatie, functie, tijdstip, grote (plek), gebruik(%), omschrijving en een afbeelding
@@ -30,3 +27,5 @@
     - Kijken naar hoe andere websites informatie tonen. (AirBnB)
     - Formulier om de API te beheren.
 - **Want to have**, but will not happen this sprint, doen we niet maar is het noteren waard
+
+- [💌 Debrief](https://github.com/M4TThys123/SPRINT-8-Coding-the-Curbs/wiki/%F0%9F%92%8C-Debriefing)
