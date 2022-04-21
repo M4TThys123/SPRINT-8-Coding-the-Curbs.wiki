@@ -6,6 +6,21 @@ Bij de **getData** worden de fetch(data) clean(data) en store(data) uitgevoerd, 
 
 Bij **interactie** op de pagina word je doormiddl van een (click) via router.js/handleRoute()terug verwezen naar api.js/getData. Indien er iets fout gaat bij het ophalen van de data kom je bij de state.js/state(err), dit is een foutmelding pagina.
 
+# Hoe structureer  je code
+
+**# 1 file**
+1. let & const
+2. logic= de volgorde waarin de functies worden aan groeperen (eventlisteners, loading)
+3. functions = ['get()', 'render()'];
+
+**# file per ‘module’**
+= [’main.js’, ‘get.js’ ‘render.js’]
+
+**# modules**
+main.js
+import ... get.js
+import ... render.js
+
 ```javascript
 const smartzoneTable = document.querySelector('.card-wapper');
 
@@ -56,3 +71,4 @@ async function renderSmartzones(smartzones) {
 }
 
 ```
+
